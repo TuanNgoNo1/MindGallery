@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Brown Theme Colors (darker than before) -->
+    <color name="background_beige">#E8DDD0</color>
+    <color name="background_cream">#D9CEC1</color>
+    <color name="text_dark_brown">#4A2C1A</color>
+    <color name="text_brown">#5C3D2E</color>
+    <color name="button_dark_brown">#6B4423</color>
+    <color name="button_brown">#5A3618</color>
+    <color name="nav_bar_brown">#4A2C1A</color>
+    <color name="input_field_bg">#FFFFFF</color>
+    <color name="placeholder_gray">#A0A0A0</color>
+    <color name="card_background">#F5F0E8</color>
+    <color name="hashtag_bg">#E8DDD0</color>
+    
+    <!-- Bottom Navigation Colors -->
+    <color name="nav_icon_selected">#FFFFFF</color>
+    <color name="nav_icon_unselected">#A89680</color>
+    <color name="nav_text_selected">#FFFFFF</color>
+    <color name="nav_text_unselected">#A89680</color>
+    
+    <!-- Legacy colors (keeping for compatibility) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pastel_bg">#E8DDD0</color>
+</resources>

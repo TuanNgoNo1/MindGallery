@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" 
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp">
+    
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        
+        <ImageView
+            android:id="@+id/img"
+            android:layout_width="match_parent" 
+            android:layout_height="200dp"
+            android:adjustViewBounds="true"
+            android:minHeight="180dp"
+            android:maxHeight="400dp" 
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/media_thumbnail"/>
+        
+        <!-- Nút xóa -->
+        <ImageButton
+            android:id="@+id/btnRemove"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@android:drawable/ic_menu_close_clear_cancel"
+            android:backgroundTint="@android:color/white"
+            android:contentDescription="Remove"
+            android:padding="4dp"/>
+    </FrameLayout>
+    
+</com.google.android.material.card.MaterialCardView>

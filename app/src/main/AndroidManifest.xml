@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Quyền đọc media -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MindGallery">
+
+        <!-- ViewerActivity: dùng khi bấm vào ảnh/video -->
+        <activity
+            android:name=".viewer.ViewerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MindGallery.NoActionBar" />
+
+        <!-- AlbumDetailActivity: Dùng khi bấm vào ảnh/video trong Collections -->
+        <activity
+            android:name=".ui.albums.AlbumDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MindGallery" />
+
+        <!-- CollectionDetailActivity: Hiển thị notes trong collection -->
+        <activity
+            android:name=".ui.albums.CollectionDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MindGallery" />
+
+        <!-- SplashActivity: màn hình loading với logo -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MindGallery.NoActionBar"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MainActivity: màn hình chính -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name" />
+
+        <!-- NoteEditorActivity-->
+        <activity
+            android:name=".ui.notes.NoteEditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.MindGallery" />
+
+        <activity android:name=".ui.profile.LoginActivity" />
+        <activity android:name=".ui.profile.SignUpActivity" />
+        <activity android:name=".ui.profile.ResetPasswordActivity"/>
+        <activity android:name=".ui.profile.ChangePasswordActivity"/>
+        <activity android:name=".ui.profile.EditProfileActivity"/>
+
+    </application>
+</manifest>

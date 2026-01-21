@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:padding="24dp" android:background="@color/pastel_bg"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <TextView
+        android:text="@string/edit_profile"
+        android:textSize="28sp" android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <!-- đổi sang id chuẩn để code bind -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="48dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:strokeWidth="0dp"
+        android:clipToOutline="true">
+        
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:background="@drawable/bg_circle"
+            android:src="@drawable/ic_person_128"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:clipToOutline="true"
+            android:outlineProvider="bounds"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:id="@+id/btnPickAvatar"
+        android:text="@string/choose_avatar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etName" android:hint="@string/username"
+        android:layout_marginTop="24dp"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:background="@drawable/bg_row_card" android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:text="@string/save"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent" android:layout_height="52dp"/>
+</LinearLayout>

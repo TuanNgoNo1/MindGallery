@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected state: dark brown text on beige background - good contrast -->
+    <item android:state_checked="true" android:color="@color/text_dark_brown" />
+    <!-- Unselected state: light beige text on dark brown background -->
+    <item android:color="@color/nav_text_unselected" />
+</selector>

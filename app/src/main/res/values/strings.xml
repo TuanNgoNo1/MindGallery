@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">MindGallery</string>
+
+    <!-- Bottom bar -->
+    <string name="library">Library</string>
+    <string name="photos">Photos</string>
+    <string name="collections">Collections</string>
+    <string name="profile">Profile</string>
+    <string name="favorites">Favorites</string>
+    <string name="notes">Notes</string>
+    <string name="create">Create</string>
+    <string name="create_note">Create note</string>
+
+    <!-- Item/grid -->
+    <string name="favorite">Favorite</string>
+    <string name="media_thumbnail">Media thumbnail</string>
+    <string name="video_duration_placeholder">0:00</string>
+    <string name="app_title">MindGallery</string>
+
+    <!-- Tab Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_avatar">Profile avatar</string>
+    <string name="profile_username_placeholder">username</string>
+    <string name="login">Log in</string>
+    <string name="signup">Sign up</string>
+    <string name="forgot_password_q">Forgot password?</string>
+    <string name="hello">Hello</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="change_password">Change password</string>
+    <string name="sign_out">Sign out</string>
+
+    <!-- Auth screens -->
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="dont_have_account">Don’t have an account? Sign up </string>
+    <string name="already_have_account">Already have an account? Log in </string>
+
+    <!-- Avatar + toast -->
+    <string name="choose_avatar">Choose avatar</string>
+    <string name="saved">Saved</string>
+    <string name="success">Success</string>
+    <string name="password_not_match">Passwords do not match</string>
+
+    <!-- Alternate label if cần -->
+    <string name="sign_up">Sign up</string>
+
+    <!-- 🔧 Added to fix missing references -->
+    <string name="old_password">Old password</string>
+    <string name="new_password">New password</string>
+    <string name="delete">Xóa</string>
+    <string name="reset_password">Reset password</string>
+    <string name="save">Save</string>
+    <string name="reset_password_title">Reset Password</string>
+
+    <!-- Tab Notes -->
+    <string name="search">Tìm kiếm</string>
+    <string name="title">Tiêu đề</string>
+    <string name="tags_hint">hashtags (cách nhau bởi dấu phẩy hoặc khoảng trắng)</string>
+    <string name="write_something">Viết gì đó…</string>
+    <string name="bold">Bold</string>
+    <string name="italic">Italic</string>
+    <string name="underline">Underline</string>
+    <string name="strikethrough">Strikethrough</string>
+    <string name="bullets">Bullets</string>
+    <string name="add_image">Chèn ảnh</string>
+    <string name="add_video">Chèn video</string>
+    <string name="autosave_ready">Tự động lưu đã bật</string>
+    <string name="autosave_saving">Đang lưu…</string>
+    <string name="autosave_saved">Đã lưu</string>
+    <string name="untitled">(Untitled)</string>
+    <string name="note_editor">Tiêu đề</string>
+
+
+</resources>

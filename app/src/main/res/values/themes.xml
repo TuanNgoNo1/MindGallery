@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MindGallery" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background_beige</item>
+        <item name="colorSurface">@color/background_beige</item>
+        <item name="colorSurfaceVariant">@color/input_field_bg</item>
+        <!-- Surface container highest - dùng cho active indicator của bottom navigation -->
+        <item name="colorSurfaceContainerHighest">@color/background_beige</item>
+        
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_dark_brown</item>
+        <item name="android:textColorSecondary">@color/text_brown</item>
+        <item name="android:textColorHint">@color/placeholder_gray</item>
+        <item name="colorOnSurface">@color/text_dark_brown</item>
+        <item name="colorOnSurfaceVariant">@color/text_brown</item>
+        
+        <!-- Primary colors (buttons, accents) -->
+        <item name="colorPrimary">@color/button_dark_brown</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/background_beige</item>
+        <item name="colorOnPrimaryContainer">@color/text_dark_brown</item>
+        <!-- Secondary container - Material3 có thể dùng cho active indicator -->
+        <item name="colorSecondaryContainer">@color/background_beige</item>
+        <item name="colorOnSecondaryContainer">@color/text_dark_brown</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/nav_bar_brown</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- ActionMode style -->
+        <item name="actionModeStyle">@style/Theme.MindGallery.ActionMode</item>
+    </style>
+
+    <style name="Theme.MindGallery.NoActionBar" parent="Theme.MindGallery">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Bo góc toàn bộ 20dp (dùng cho ô vuông) -->
+    <style name="ShapeAppearance.MindGallery.All20" parent="ShapeAppearance.Material3.Corner.None">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="Shape.All.20" parent="ShapeAppearance.MindGallery.All20"/>
+    <style name="RowAction">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:background">@drawable/bg_row_card</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+    <style name="RowIcon">
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:tint">?attr/colorOnSurface</item>
+    </style>
+    <style name="RowText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Rounded16Shape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Rounded24Shape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- Bottom Navigation Active Indicator Style - Màu nền theme cho selected item -->
+    <style name="Widget.MindGallery.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.MindGallery.BottomNavIndicator</item>
+    </style>
+
+    <!-- Shape cho active indicator - bo tròn -->
+    <style name="ShapeAppearance.MindGallery.BottomNavIndicator" parent="ShapeAppearance.Material3.Corner.None">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Text Appearance cho Bottom Navigation - đảm bảo text luôn hiển thị -->
+    <style name="TextAppearance.MindGallery.BottomNav.Active" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_dark_brown</item>
+    </style>
+    
+    <style name="TextAppearance.MindGallery.BottomNav.Inactive" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/nav_text_unselected</item>
+    </style>
+
+    <!-- Bottom Navigation Style (dạng ban đầu, chỉ thay đổi màu selected) -->
+    <style name="Widget.MindGallery.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/nav_bar_brown</item>
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_text_selected</item>
+        <item name="android:elevation">8dp</item>
+        <item name="itemIconSize">24dp</item>
+        <item name="itemRippleColor">@android:color/transparent</item>
+        <!-- Đảm bảo text luôn hiển thị cho cả selected và unselected -->
+        <item name="labelVisibilityMode">labeled</item>
+        <!-- Text appearance cho active và inactive -->
+        <item name="itemTextAppearanceActive">@style/TextAppearance.MindGallery.BottomNav.Active</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.MindGallery.BottomNav.Inactive</item>
+        <!-- Sử dụng active indicator style với màu nền beige -->
+        <item name="itemActiveIndicatorStyle">@style/Widget.MindGallery.BottomNavigationView.ActiveIndicator</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.MindGallery.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/button_dark_brown</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.MindGallery.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/button_dark_brown</item>
+        <item name="android:textColor">@color/text_dark_brown</item>
+    </style>
+
+    <!-- Chip-style Button for Login/Signup - Rounded với border rõ -->
+    <style name="Widget.MindGallery.Button.Chip" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/button_dark_brown</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/text_dark_brown</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Card Image Top Radius Only -->
+    <style name="ShapeAppearance.MindGallery.CardTop" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">16dp</item>
+        <item name="cornerSizeTopRight">16dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Filter Chip Style - Border tròn như ảnh mẫu -->
+    <style name="Widget.MindGallery.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="checkedIconVisible">true</item>
+        <item name="checkedIconTint">@color/background_beige</item>
+    </style>
+
+    <!-- ActionMode Style - Màu theme cho thanh selection -->
+    <style name="Theme.MindGallery.ActionMode">
+        <item name="android:background">@color/background_cream</item>
+        <item name="colorControlNormal">@color/button_dark_brown</item>
+        <item name="android:textColorPrimary">@color/button_dark_brown</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:actionModeCloseDrawable">@android:drawable/ic_menu_close_clear_cancel</item>
+    </style>
+
+</resources>
