@@ -118,16 +118,6 @@ An intelligent Android application for managing photos and notes with a Notion-s
                  android:maxSdkVersion="32" />
 ```
 
-## 📸 Screenshots
-
-| Photos Tab | Notes Tab | Note Editor |
-|------------|-----------|-------------|
-| Masonry layout with media | Grid with search | Rich-text editor |
-
-| Collections | Profile |
-|-------------|---------|
-| Organized albums | User management |
-
 ## 🎯 Key Technical Achievements
 
 ### Performance Optimization
